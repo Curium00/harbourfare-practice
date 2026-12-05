@@ -12,6 +12,7 @@ PASSENGER_DISCOUNTS = {
     "adult": 0,
     "child": 50,
     "student": 25,
+    "senior": 40,
 }
 
 PEAK_SURCHARGE_PERCENT = 20
