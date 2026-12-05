@@ -39,3 +39,9 @@ def test_unknown_passenger_type_is_rejected():
 def test_format_cents():
     assert format_cents(1250) == "$12.50"
     assert format_cents(5) == "$0.05"
+
+
+def test_senior_fare_is_forty_percent_off():
+    # Council decision #12: 40% off for riders 65+.
+    assert quote("Downtown - Woodside", "senior") == 210
+    assert quote("Downtown - Woodside", "senior", peak=True) == 250
